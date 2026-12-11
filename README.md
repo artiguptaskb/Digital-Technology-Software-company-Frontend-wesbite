@@ -23,9 +23,11 @@ It demonstrates the practical application of frontend development technologies, 
 
 ### Homepage Preview
 
-
+![Homepage Preview](./screenshot/Home-page-screenshot.jpg)
 
 ### Full Website Preview
+
+![Full Website Preview](./screenshot/full-page.png)
 
 
 
