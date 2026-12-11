@@ -108,7 +108,7 @@ Digital-Technology-Software-company-Frontend-wesbite/
 ├── images/
 ├── fonts/
 ├── screenshots/
-│   ├── Home-page-screenshot.jpg
+│   ├──Home-page-screenshot.jpg
 │   └── full-page.png
 │
 └── README.md
