@@ -27,7 +27,7 @@ It demonstrates the practical application of frontend development technologies, 
 
 ### Full Website Preview
 
-![Full Website Preview](./screenshot/full-page.png)
+![Full Website Preview](./screenshot/Footer-page.jpg)
 
 
 
